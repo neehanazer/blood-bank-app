@@ -25,7 +25,7 @@ const NavBar = () => {
                           <Link
                             class="nav-link active"
                             aria-current="page"
-                            to="/add"
+                            to="/"
                           >
                             Add Donor Form
                           </Link>
